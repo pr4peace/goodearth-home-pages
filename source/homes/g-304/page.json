@@ -1,0 +1,621 @@
+{
+ "id": "G-304",
+ "project": "Malhar Cadence",
+ "type": "2 bed + study",
+ "where_line": "Third floor, Block G",
+ "title": "G-304, Malhar Cadence",
+ "hero": {
+  "still": "01_dining_from_entry",
+  "film": "homes/g-304/film/page_title/dining_title_loop_web.mp4",
+  "pos": "40% 50%",
+  "sentence": "The ease of single-floor living, openness and intimacy of lush gardens and the privacy of a villa.",
+  "alt": "dining and kitchen seen from the entry"
+ },
+ "where": {
+  "map": "homes/cadence-ground-floor-master-plan.jpg",
+  "map_crop": [
+   0.01,
+   0.18,
+   0.995,
+   0.72
+  ],
+  "pin": [
+   0.3162,
+   0.5855
+  ],
+  "map_caption": "Malhar map and the Cadence ground floor plan. Floors above ground are drawn as repeats of the ground floor, as a diagram. Landscaping details are representative.",
+  "steps": [
+   [
+    "Malhar eco-village",
+    "Spread over 65 acres and home to over 840 families."
+   ],
+   [
+    "Cadence",
+    "The 10th community at Malhar eco-village. 145 homes. Ground + 4 floors. Lush green all around."
+   ],
+   [
+    "Block G",
+    "The lift and staircase core are for just 2 homes/floor and leads to an open lobby for these homes."
+   ],
+   [
+    "G-304",
+    "Third floor, directly above G 004. 2 bed + study."
+   ]
+  ],
+  "village": {
+   "image": "homes/malhar-with-cadence.png",
+   "focus": [
+    0.166,
+    0.329
+   ],
+   "alt": "Outline of Malhar eco-village with Cadence marked"
+  },
+  "floors": [
+   "Ground floor",
+   "First floor",
+   "Second floor",
+   "Third floor",
+   "Fourth floor"
+  ],
+  "floor": 3,
+  "stack_caption": "Diagram of the floors, not to scale.",
+  "stack": false,
+  "map_brochure": "homes/cadence-plan-from-brochure.jpg",
+  "map_paper": [
+   236,
+   242,
+   237
+  ],
+  "morph": {
+   "village": "homes/malhar-map-cadence-highlight.png",
+   "alt": "Malhar eco-village, then Cadence within it, then Block G with its floors stacked and G-304 on the third floor",
+   "fit": {
+    "scale": 0.20010838858103816,
+    "rot": 173.5,
+    "tx": 6098.9283024292645,
+    "ty": 3089.4732690086876
+   },
+   "block": {
+    "crop": [
+     2800,
+     2800,
+     4400,
+     3950
+    ],
+    "room": 1.95,
+    "shift": [
+     0,
+     0
+    ],
+    "outline": [
+     [
+      2880,
+      3220
+     ],
+     [
+      3180,
+      3190
+     ],
+     [
+      3320,
+      3120
+     ],
+     [
+      3480,
+      3010
+     ],
+     [
+      3590,
+      2885
+     ],
+     [
+      3790,
+      3290
+     ],
+     [
+      4022,
+      3560
+     ],
+     [
+      3996,
+      3900
+     ],
+     [
+      2990,
+      3900
+     ],
+     [
+      2900,
+      3500
+     ]
+    ],
+    "leave_out": [
+     [
+      [
+       3160,
+       3412
+      ],
+      [
+       3360,
+       3404
+      ],
+      [
+       3420,
+       3445
+      ],
+      [
+       3560,
+       3372
+      ],
+      [
+       3625,
+       3290
+      ],
+      [
+       3760,
+       3225
+      ],
+      [
+       4030,
+       3520
+      ],
+      [
+       4030,
+       3578
+      ],
+      [
+       3700,
+       3545
+      ],
+      [
+       3165,
+       3498
+      ]
+     ]
+    ]
+   },
+   "home": {
+    "image": "homes/g-304/finish/r6/26_plan.jpg",
+    "frame": 1920,
+    "scale": 0.35219980023600156,
+    "rot": -11.052296569888057,
+    "tx": 2807.9216707253904,
+    "ty": 3222.509326424639
+   },
+   "pin": [
+    3086,
+    3368
+   ],
+   "floors": [
+    "Ground floor",
+    "First floor",
+    "Second floor",
+    "Third floor"
+   ]
+  }
+ },
+ "plan": {
+  "image": "26_plan",
+  "north": 108.9,
+  "labels": "26b_rendered_plan_labels.json",
+  "order": [
+   "Living",
+   "Dining",
+   "Verandah",
+   "Terrace Garden",
+   "Kitchen",
+   "Study",
+   "Bedroom 1",
+   "Toilet@Bedroom 1",
+   "Bedroom 2",
+   "Toilet@Bedroom 2"
+  ],
+  "lead": "Heart of the house. Space flows from the living room to the dining and the open kitchen. Then, on to a transitional verandah and the planted, open terrace garden."
+ },
+ "heights": {
+  "Floor to ceiling": "9'-2\"",
+  "Floor to floor": "9'-9\""
+ },
+ "sections": {
+  "A": {
+   "image": "26_section",
+   "rooms": [
+    "Study",
+    "Kitchen",
+    "Dining",
+    "Living"
+   ]
+  },
+  "B": {
+   "image": "26_section_bedrooms",
+   "rooms": [
+    "Bedroom 1",
+    "Study",
+    "Bedroom 2"
+   ]
+  },
+  "C": {
+   "image": "26_section_verandah",
+   "rooms": [
+    "Dining",
+    "Verandah",
+    "Terrace Garden"
+   ]
+  }
+ },
+ "rooms": [
+  {
+   "img": "19_entry",
+   "name": "Entry",
+   "pos": "50% 50%",
+   "line": "The main door opens into the dining, with a foyer table beside it."
+  },
+  {
+   "img": "21_across_the_dining_table",
+   "name": "Dining",
+   "pos": "50% 50%",
+   "line": "The dining sits at the centre of the home, between the kitchen, the living and the verandah."
+  },
+  {
+   "img": "12_living_wide",
+   "name": "Living",
+   "pos": "60% 50%",
+   "air": [
+    [
+     34,
+     0,
+     16,
+     22
+    ],
+    [
+     44,
+     5,
+     19,
+     26
+    ],
+    [
+     54,
+     9,
+     15,
+     20
+    ],
+    [
+     62,
+     3,
+     21,
+     28
+    ],
+    [
+     70,
+     12,
+     17,
+     24
+    ],
+    [
+     78,
+     7,
+     18,
+     22
+    ]
+   ],
+   "line": "This means excellent cross-ventilation and a larger sense of space.",
+   "notes": [
+    {
+     "x": 24,
+     "y": 47,
+     "text": "Windows: Seasoned hardwood, clear glass (except for toilets), finished with cashew oil."
+    }
+   ],
+   "sun": {
+    "dir": "homes/g-304/out/sun_day/12_living_wide",
+    "times": [
+     "1200",
+     "1300",
+     "1400",
+     "1500",
+     "1600",
+     "1700",
+     "1750"
+    ],
+    "base": "1600",
+    "label": "The sun on 17 December"
+   }
+  },
+  {
+   "say": "Cashew oil polish",
+   "text": "The windows and doors are finished with cashew oil, not a polyurethane coat. The oil soaks into the timber and leaves it open to the air, so the wood can be oiled again over the years without stripping it back.",
+   "draft": true,
+   "cut": [
+    "08_study",
+    [
+     0.25,
+     0.05,
+     0.75,
+     0.65
+    ]
+   ]
+  },
+  {
+   "img": "04_kitchen",
+   "name": "Kitchen",
+   "pos": "55% 50%",
+   "line": "Open kitchen that visually blends in with the dining area."
+  },
+  {
+   "pair": [
+    {
+     "img": "15_breakfast_counter",
+     "name": "Breakfast counter",
+     "line": "Between the kitchen and the dining, open on the dining side."
+    },
+    {
+     "img": "24_verandah_through_the_door",
+     "name": "Dining to verandah",
+     "line": "The French door from the dining opens onto the verandah."
+    }
+   ]
+  },
+  {
+   "img": "06_verandah_looking_out",
+   "name": "Verandah",
+   "pos": "50% 50%",
+   "line": "These spacious, semi-open spaces gently connect the living spaces to the terrace garden and the outdoors beyond and is a signature motif of GoodEarth’s homes.",
+   "moods": {
+    "dir": "homes/g-304/finish/moods",
+    "label": "The same view at",
+    "names": [
+     [
+      "day",
+      "Day"
+     ],
+     [
+      "dusk",
+      "Dusk"
+     ],
+     [
+      "rain",
+      "Rain"
+     ]
+    ]
+   }
+  },
+  {
+   "img": "07_terrace_to_horizon",
+   "name": "Terrace garden",
+   "pos": "50% 50%",
+   "line": "The Terrace garden works as an extension of the outdoors, bringing in the tactile experience of living close to greenery and also acts as a buffer from the outside elements.",
+   "bird": true
+  },
+  {
+   "img": "29_lobby",
+   "name": "Lobby",
+   "line": "From the lobby, the study opens at the end with no door."
+  },
+  {
+   "img": "08_study",
+   "name": "Study",
+   "pos": "65% 50%",
+   "line": "A quiet, tucked away space that isolates sound and is great to read or work from.",
+   "notes": [
+    {
+     "x": 80,
+     "y": 30,
+     "left": true,
+     "text": "Distemper is vapour permeable and allows the walls to breathe. It’s also non-toxic, has low volatile organic compounds (VOCs)."
+    }
+   ],
+   "moods": {
+    "dir": "homes/g-304/finish/moods",
+    "label": "The same view at",
+    "names": [
+     [
+      "day",
+      "Day"
+     ],
+     [
+      "dusk",
+      "Dusk"
+     ]
+    ]
+   }
+  },
+  {
+   "img": "22_side_table_by_the_window",
+   "name": "",
+   "pos": "50% 50%",
+   "line": "",
+   "alt": "A side table by the window in G-304"
+  },
+  {
+   "say": "Light and air",
+   "text": "Large windows, wide verandahs, air channels for circulation, and thermally conducive materials are all features which reduce the necessity for artificial light and ventilation.",
+   "cut": [
+    "17_grill_shadow_on_kota",
+    [
+     0.08,
+     0.42,
+     1.0,
+     0.95
+    ]
+   ],
+   "draft": false,
+   "cut_sun": {
+    "dir": "homes/g-304/out/sun_day/17_grill_shadow_on_kota",
+    "times": [
+     "1550",
+     "1650"
+    ]
+   }
+  },
+  {
+   "img": "13_bedroom1_wide", "phone_full": true,
+   "name": "Bedroom 1",
+   "pos": "72% 50%",
+   "lamp": [
+    0.899,
+    0.51,
+    1.0
+   ],
+   "line": "In contrast to the open common spaces the bedrooms are tucked away with a space between them and the open spaces.",
+   "notes": [
+    {
+     "x": 63,
+     "y": 63,
+     "text": "Bay windows give bedrooms a bright and airy alcove that doubles as a sitting area."
+    }
+   ]
+  },
+  {
+   "img": "14_bedroom2_wide", "phone_full": true,
+   "name": "Bedroom 2",
+   "pos": "50% 50%",
+   "line": "The second bedroom, with its own bay window and two more windows on the north wall."
+  },
+  {
+   "pair": [
+    {
+     "img": "09_bedroom1_bay", "phone_full": true,
+     "name": "Bay window, bedroom 1",
+     "line": "A seat in the window, 600 mm deep."
+    },
+    {
+     "img": "28_toilet_bedroom1",
+     "name": "Toilet, bedroom 1",
+     "line": "Basin counter across the end, then the WC, then an open shower."
+    }
+   ]
+  },
+  {
+   "pair": [
+    {
+     "img": "11_toilet",
+     "name": "Common toilet",
+     "line": "Basin counter by the door, then the WC, then an open shower."
+    },
+    {
+     "img": "11b_toilet",
+     "name": "Common toilet, from the shower",
+     "line": "Looking back to the door and the passage."
+    }
+   ]
+  },
+  {
+   "pair": [
+    {
+     "img": "18_door_detail",
+     "name": "Wood",
+     "line": "We use timber as a renewable resource that has a low carbon emission.",
+     "notes": [
+      {
+       "x": 86,
+       "y": 42,
+       "left": true,
+       "text": "Rubber-wood boards made from trees which are harvested, after their latex cycle ends, are used as door panels."
+      }
+     ]
+    },
+    {
+     "img": "17_grill_shadow_on_kota",
+     "name": "Flooring",
+     "moves": "shadows shift across the floor",
+     "line": "Natural materials age gracefully and are used in living spaces.",
+     "notes": [
+      {
+       "x": 34,
+       "y": 61,
+       "text": "Polished Kota stone, shown here, is a premium option."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The main door",
+   "text": "Recycled, seasoned teakwood is used for the main door frame and shutter. The teak comes from Athangudi in Tamil Nadu, the village known for its handmade tiles.",
+   "draft": true,
+   "cut": [
+    "19_entry",
+    [
+     0.2,
+     0.12,
+     0.56,
+     0.76
+    ]
+   ],
+   "hold": true
+  },
+  {
+   "say": "Furniture and interiors",
+   "text": "Furniture by Noku Studio and interiors by Studio Lore. Both GoodEarth initiatives.",
+   "cut": [
+    "16_dining_detail",
+    [
+     0.0,
+     0.3,
+     1.0,
+     1.0
+    ]
+   ]
+  }
+ ],
+ "wall": {
+  "title": "How the wall works",
+  "paras": [
+   [
+    "Hollow clay blocks",
+    "One of the best available in terms of energy efficiency, these blocks are made by extruding a natural clay mix with additives like coal ash, rice husk and saw dust and fired in a kiln using natural gas. The blocks are designed with perforations to reduce its weight while maintaining compressive strength."
+   ],
+   [
+    "Terracotta clay Hourdis",
+    "Used alongside clay blocks these elements impart a natural aesthetic while making the building sustainable, efficient and visually appealing."
+   ]
+  ],
+  "slot": "Wall section drawing to come",
+  "figure": "homes/g-304/out/wall_figure.svg",
+  "story": "homes/figures/out/wall",
+  "pull": "Pull the wall apart",
+  "layers": [
+   [
+    "face",
+    "Terracotta Hourdi block",
+    "The face that is seen."
+   ],
+   [
+    "poro",
+    "Porotherm hollow clay block",
+    "The wall behind it, on the room side."
+   ]
+  ],
+  "note": "Sample figure, not to scale. Sizes and fixing will follow the wall section drawing."
+ },
+ "close": {
+  "logo": "GoodEarth logo horizontal.svg",
+  "wordmark": "Malhar Cadence",
+  "fine": [
+   "RERA: PRM/KA/RERA/1251/310/PR/070125/007359. Promoter: Good Earth Eco Communities Private Limited.",
+   "Images are artist's impressions for representation only. Furniture, furnishings, kitchen fit-out and planting shown are indicative and not part of the standard offering.",
+   "Polished Kota stone flooring shown is a premium option and is not part of the brochure specification."
+  ],
+  "wordmark_image": "kit/logos/cadence_wordmark_white_from_brochure.png",
+  "logo_ink": "#262422"
+ },
+ "draw": {
+  "title": "From drawing to home",
+  "line": "The same view three ways: the architect’s sketch, the model built from the working drawings, and the home as it is imagined.",
+  "alt": "the study",
+  "steps": [
+   [
+    "homes/g-304/out/sketch/08_study_sketch.jpg",
+    "As sketched"
+   ],
+   [
+    "homes/g-304/out/stills/08_study_landscape.png",
+    "As modelled"
+   ],
+   [
+    "homes/g-304/finish/r6/08_study.jpg",
+    "As imagined"
+   ]
+  ]
+ }
+}

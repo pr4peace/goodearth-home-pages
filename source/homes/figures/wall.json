@@ -1,0 +1,173 @@
+{
+ "id": "wall",
+ "project": "Malhar Cadence",
+ "title": "How the wall works",
+ "facts": "homes/cadence-wall-facts.md",
+ "sides": [
+  "Outside",
+  "Room"
+ ],
+ "sample_mm": {
+  "length": 930,
+  "height": 650
+ },
+ "layers": [
+  {
+   "id": "face",
+   "name": "Terracotta Hourdi block",
+   "thickness": 100,
+   "kind": "block",
+   "unit_mm": {
+    "length": 300,
+    "height": 50,
+    "joint": 10
+   },
+   "cores": {
+    "across": 2,
+    "up": 1
+   },
+   "tone": "accent",
+   "says": "The face that is seen.",
+   "line": "Used alongside clay blocks these elements impart a natural aesthetic while making the building sustainable, efficient and visually appealing.",
+   "line_source": "Cadence brochure, p23",
+   "source": "CEPT 2026, fig 7 p21: exposed Hourdi cladding 300 x 100 x 50 mm, 10 mm cement mortar",
+   "short": "Terracotta"
+  },
+  {
+   "id": "mortar",
+   "name": "Cement mortar",
+   "thickness": 15,
+   "kind": "sheet",
+   "tone": "grey",
+   "says": "Binds the two layers. No air gap.",
+   "line": null,
+   "source": "CEPT 2026, fig 7 p21: 15 mm cement mortar",
+   "short": "Mortar"
+  },
+  {
+   "id": "poro",
+   "name": "Porotherm hollow clay block",
+   "thickness": 200,
+   "kind": "block",
+   "unit_mm": {
+    "length": 400,
+    "height": 200,
+    "joint": 10
+   },
+   "cores": {
+    "across": 3,
+    "up": 3
+   },
+   "tone": "clay",
+   "says": "The wall itself.",
+   "line": "The blocks are designed with perforations to reduce its weight while maintaining compressive strength. This results in lower structural loads, excellent thermal and sound insulation, low water absorption, ease of building and overall a low degree of embodied and operational carbon emissions.",
+   "line_source": "Cadence brochure, p22 to p23",
+   "source": "CEPT 2026, fig 7 p21: Porotherm block 400 x 200 x 200 mm; Wienerberger India product page (HP 200)",
+   "short": "Porotherm"
+  },
+  {
+   "id": "plaster",
+   "name": "Plaster",
+   "thickness": 15,
+   "kind": "sheet",
+   "tone": "pale",
+   "says": "The room side, finished in distemper.",
+   "line": null,
+   "source": "CEPT 2026, fig 7 p21: 15 mm plaster inside",
+   "short": "Plaster"
+  }
+ ],
+ "cores_note": "Hollows are drawn as in the CEPT section; their number and shape are indicative.",
+ "heat": {
+  "steady": {
+   "outside_c": 35,
+   "inside_c": 25,
+   "label": "Simulated for a steady 35 °C outside and 25 °C inside.",
+   "source": "CEPT University study of Cadence walls, 2026"
+  },
+  "u": {
+   "unit": "W/m²K",
+   "label": "Heat passing through one square metre, for each degree of difference",
+   "this": {
+    "name": "This wall",
+    "value": 1.2,
+    "source": "CEPT 2026, simulated"
+   },
+   "compare": [
+    {
+     "name": "The same wall with a solid concrete block behind (the earlier design)",
+     "value": 1.85,
+     "source": "CEPT 2026, simulated"
+    },
+    {
+     "name": "230 mm brick wall, plastered",
+     "value": 2.41,
+     "source": "BMTPC and CEPT database, measured"
+    }
+   ]
+  }
+ },
+ "people": {
+  "lines": [
+   {
+    "big": "About a third less",
+    "text": "heat passes through than if the same wall were built on solid concrete block.",
+    "source": "1.2 against 1.85 W/m²K. CEPT University study of Cadence walls, 2026 (simulated).",
+    "draft": true
+   },
+   {
+    "big": "9 hours",
+    "text": "before the afternoon heat is felt on the inside face, at a tenth of its strength.",
+    "source": "CEPT 2026, simulated, east wall, Bengaluru",
+    "draft": true,
+    "hold": "Facts sheet 2.3: the author must confirm which wall was modelled."
+   },
+   {
+    "big": "90% of May",
+    "text": "comfortable with no air conditioning (62% of April, 100% of June).",
+    "source": "CEPT 2026, simulated, home A-001, Bengaluru",
+    "draft": true,
+    "hold": "Facts sheet 2.3."
+   }
+  ],
+  "close": "Excellent thermal and sound insulation.",
+  "close_source": "Cadence brochure, p23"
+ },
+ "note": "Drawn to scale from a research section (CEPT, 2026). How the Hourdi is tied back is not shown.",
+ "draft_note": "Draft wording, to be reviewed.",
+ "baseline_note": "Baseline is the solid concrete block wall first planned for Cadence (Prashanth, 18 Dec 2026).",
+ "story": [
+  {
+   "kind": "wall",
+   "weight": 8.6,
+   "caps": [
+    {
+     "big": "{total} mm thick.",
+     "at": [
+      0.46,
+      0.66
+     ]
+    },
+    {
+     "big": "Hollow clay slows the heat.",
+     "small": "Simulated, CEPT University study of Cadence walls, 2026.",
+     "at": [
+      0.74,
+      0.88
+     ],
+     "source": "Steady 35 °C outside and 25 °C inside, CEPT University study of Cadence walls, 2026 (simulated); CEPT fig 7; brochure p23"
+    },
+    {
+     "big": "About a third less heat than on solid concrete block.",
+     "small": "Simulated, CEPT University study of Cadence walls, 2026.",
+     "at": [
+      0.88,
+      1.0
+     ],
+     "source": "U 1.2 against 1.85 W/m²K, CEPT 2026, simulated"
+    }
+   ]
+  }
+ ],
+ "story_note": "19 Dec 2026: no house pictures; labels inside the drawing; ONE live drawing: the wall opens, each layer is named, it closes, then the camera swings from the isometric view round to the flat section (a morph, not a cut: his 'I love things morphing from different planes'), then the heat. The heat delay stays out. 'at' is the scroll window of a line (0..1 of the beat)."
+}
